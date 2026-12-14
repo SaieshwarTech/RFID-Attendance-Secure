@@ -1,0 +1,13 @@
+Secure RFID Attendance System
+=============================
+
+   +-----------------+     +-------------------+     +------------------+
+   | RC522 (SPI)     | --> |      ESP32        | --> | Signed record -> |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
