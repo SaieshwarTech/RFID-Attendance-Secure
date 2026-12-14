@@ -6,7 +6,7 @@
 [![License](https://img.shields.io/badge/license-MIT-lightgrey.svg)](LICENSE)
 [![Made by SaieshwarTech](https://img.shields.io/badge/made%20by-SaieshwarTech-black.svg)](https://github.com/SaieshwarTech)
 
-> Attendance with signed records and duplicate-scan protection.
+> ESP32 IoT security project (Arduino/C++): Attendance with signed records and duplicate-scan protection
 
 An **ESP32 IoT security** project focused on record integrity, anti-spoofing.
 Part of a 131-project IoT & hardware-security collection by **SaieshwarTech**.
@@ -27,7 +27,7 @@ Record integrity, anti-spoofing.
 ```mermaid
 flowchart LR
     A[Input: RC522 SPI] --> B[Controller: ESP32]
-    B --> C[Output: Signed record to Cloud]
+    B --> C[Output: Signed / encrypted telemetry]
     B --> D[Wi-Fi, TLS, MQTT]
     D --> E[Backend: Node + Express]
     E --> F[(MongoDB)]
@@ -53,8 +53,13 @@ RFID-Attendance-Secure/
 - Hash any UIDs/PINs; use **TLS** or **signed payloads** for telemetry.
 - Attack-style tooling (scanning, jamming/deauth detection, honeypots) — **authorized networks only**.
 
+## Keywords
+Secure RFID Attendance System · ESP32 · ESP32, RC522, LCD · Record integrity, anti-spoofing. · Arduino · C++ ·
+IoT security · embedded systems · hardware security · firmware · cybersecurity ·
+Espressif ESP32 · secure IoT · esp32 · esp32-arduino · iot · iot-security · internet-of-things · embedded · embedded-systems · arduino · cybersecurity · security
+
 ## Topics
-`esp32` `iot` `iot-security` `embedded` `arduino` `cybersecurity` `hardware-security` `firmware` `rfid` `attendance` `secure`
+`esp32` `esp32-arduino` `iot` `iot-security` `internet-of-things` `embedded` `embedded-systems` `arduino` `cybersecurity` `security` `hardware-security` `firmware` `espressif` `microcontroller` `rfid` `rc522` `can-bus` `attendance-system` `attendance` `secure`
 
 ---
 
